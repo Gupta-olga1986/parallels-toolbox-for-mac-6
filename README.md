@@ -62,3 +62,4 @@ Pin your five most used tools to the menu bar on the first launch and leave the 
 Parallels and Parallels Toolbox are trademarks of Parallels International GmbH. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Tool behaviour may differ between releases.
 
 <!-- m:2441e34be4 -->
+
